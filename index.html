@@ -1,0 +1,62 @@
+<!DOCTYPE HTML>
+<html>
+
+<head>
+    <title>Pokemon Viewer</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <main class="container">
+        <h1>Pokémon Card Viewer</h1>
+
+        <button id="load-pokemon" style="margin-bottom: 8px;">Load Data</button>
+
+        <!-- Controls -->
+        <div role="group">
+            <button id="prev-pokemon" disabled="true">Previous</button>
+            <button id="next-pokemon" disabled="true">Next</button>
+        </div>
+
+        <!-- Card -->
+        <article>
+            <header>
+                <span id="pokemon-id">#???</span>
+                <span id="pokemon-name">...</span>
+            </header>
+
+            <img id="pokemon-img" src="#" />
+            <button id="pokemon-cry" disabled="true">&#9654; Play Cry</button>
+
+            <div id="pokemon-types"></div>
+
+            <table>
+                <tr>
+                    <th>Base Experience</th>
+                    <td id="pokemon-base-exp">...</td>
+                </tr>
+                <tr>
+                    <th>Height</th>
+                    <td id="pokemon-height">...</td>
+                </tr>
+                <tr>
+                    <th>Weight</th>
+                    <td id="pokemon-weight">...</td>
+                </tr>
+                <tr>
+                    <th>Abilities</th>
+                    <td id="pokemon-abilities">...</td>
+                </tr>
+            </table>
+
+            <div id="pokemon-stats"></div>
+
+        </article>
+
+    </main>
+
+    <script src="./script.js">
+    </script>
+</body>
+
+</html>
